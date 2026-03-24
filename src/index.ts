@@ -215,7 +215,6 @@ app.get('/api/stats', (req, res) => {
   }
 });
 
-app.listen(3001, '0.0.0.0', () => {
+app.listen(3001, () => {
   console.log(`服务器运行在 http://localhost:${PORT}`);
-  console.log(`服务器运行在 http://192.168.50.51:${PORT}`);
 });
